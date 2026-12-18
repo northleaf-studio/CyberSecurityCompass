@@ -233,6 +233,6 @@
 ---
 
 **🌟 For the complete CyberSecurity Compass platform with interactive dashboards, visit:**
-**https://bharathk2498.github.io/CyberSecurityCompass/**
+**https://northleaf-studio.github.io/CyberSecurityCompass/**
 
 *Print this reference card and keep it accessible for daily cybersecurity operations*

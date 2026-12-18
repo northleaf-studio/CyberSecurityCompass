@@ -12,7 +12,7 @@
 
 *Complete ecosystem: From beginner education to expert reference - Everything cybersecurity professionals need*
 
-[🚀 Live Platform](https://bharathk2498.github.io/CyberSecurityCompass/) • [🎓 30-Day Program](#-30-day-cybersecurity-education-program) • [🧠 Flashcards](#-cybersecurity-flashcards) • [📚 Global Standards](#-global-cybersecurity-standards) • [🛡️ Daily Operations](#-daily-security-operations) • [🚨 Incident Response](#-incident-response-playbooks)
+[🚀 Live Platform](https://northleaf-studio.github.io/CyberSecurityCompass/) • [🎓 30-Day Program](#-30-day-cybersecurity-education-program) • [🧠 Flashcards](#-cybersecurity-flashcards) • [📚 Global Standards](#-global-cybersecurity-standards) • [🛡️ Daily Operations](#-daily-security-operations) • [🚨 Incident Response](#-incident-response-playbooks)
 
 </div>
 
@@ -223,7 +223,7 @@ Just **50 minutes per day** transforms beginners into confident cybersecurity pr
 - ✅ **Keyboard Shortcuts** - Power-user efficiency features
 - ✅ **Export Capabilities** - PDF reports and data export
 
-**🌟 [Experience Live Platform](https://bharathk2498.github.io/CyberSecurityCompass/)**
+**🌟 [Experience Live Platform](https://northleaf-studio.github.io/CyberSecurityCompass/)**
 
 ---
 
@@ -292,7 +292,7 @@ Jump into **[Daily Operations Toolkit](daily-operations/security-operations-tool
 Access **[Expert Playbooks](incident-response/incident-response-playbooks.md)** for comprehensive incident response procedures.
 
 ### **👔 Executive or Manager?**
-Experience the **[Live Platform](https://bharathk2498.github.io/CyberSecurityCompass/)** for strategic dashboards and reporting tools.
+Experience the **[Live Platform](https://northleaf-studio.github.io/CyberSecurityCompass/)** for strategic dashboards and reporting tools.
 
 ---
 
@@ -326,7 +326,7 @@ CyberSecurity Compass is recognized as the definitive global reference by cybers
 
 **The journey starts here. The expertise never ends.**
 
-[![⭐ Star this Repository](https://img.shields.io/badge/⭐-Star%20this%20Repository-yellow?style=for-the-badge)](https://github.com/bharathk2498/CyberSecurityCompass)
+[![⭐ Star this Repository](https://img.shields.io/badge/⭐-Star%20this%20Repository-yellow?style=for-the-badge)](https://github.com/northleaf-studio/CyberSecurityCompass)
 [![🚀 Start Learning](https://img.shields.io/badge/🚀-Start%20Learning-blue?style=for-the-badge)](education/30-day-cybersecurity-foundations.md)
 [![🧠 Study Flashcards](https://img.shields.io/badge/🧠-Study%20Flashcards-red?style=for-the-badge)](flashcards/cybersecurity-flashcards.md)
 [![🛡️ Daily Operations](https://img.shields.io/badge/🛡️-Daily%20Operations-green?style=for-the-badge)](daily-operations/security-operations-toolkit.md)

@@ -5,7 +5,7 @@ highlighter: rouge
 # Site settings
 title: CyberSecurity Compass
 description: Advanced cybersecurity assessment and compliance framework
-url: "https://bharathk2498.github.io"
+url: "https://northleaf-studio.github.io"
 baseurl: "/CyberSecurityCompass"
 
 # Disable Jekyll processing of assets
